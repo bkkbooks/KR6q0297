@@ -1,0 +1,323 @@
+canonical_identifier: bkk:krp/KR6q0297/v1
+canonical_location: https://kanripo.org/bkk/KR6q0297/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 西山亮禪師語錄
+  identifiers:
+    alt_id:
+    - X69n1363
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X69/X69n1363.xml
+    old_id: X69n1363
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6q0297_000.yaml, hash: 'sha256:aec93626cec1b4c4bfd2e45153314b4e5a63ad3ccbe5bd81839fef4c6efc9ff4'}
+  - {seq: 1, filename: KR6q0297_001.yaml, hash: 'sha256:b08937d400d13f56b31b07782da99aedf313321c827259ddcf34106b4301be0d'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6q0297_000.markers.yaml, hash: 'sha256:45b6f4ad69cb1cbbbe6a8beb746addb69b39785e1f859c7012f2af0c92e31654'}
+  - {seq: 1, role: markers, filename: assets/KR6q0297_001.markers.yaml, hash: 'sha256:8eee10defad91d1e57b654c634e24eaaddbc1f0e6a1ddd9cc37650dabbe77dc8'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6q0297_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 1363-A 西山和尚語錄序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0297_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 2874
+  label: 西山亮禪師語錄
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0297_X_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 西山和尚住建康府清真禪院語錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0297_X_001-mulu-2
+    span:
+    - body
+    - 681
+    - 681
+  label: 西山和尚住慶元府靈隱禪院語錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0297_X_001-mulu-3
+    span:
+    - body
+    - 700
+    - 700
+  label: 指三門
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0297_X_001-mulu-4
+    span:
+    - body
+    - 723
+    - 723
+  label: 拈帖
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0297_X_001-mulu-5
+    span:
+    - body
+    - 1597
+    - 1597
+  label: 偈頌
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0297_X_001-mulu-6
+    span:
+    - body
+    - 1599
+    - 1599
+  label: 芭蕉拄杖子
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0297_X_001-mulu-7
+    span:
+    - body
+    - 1632
+    - 1632
+  label: 靈雲見桃花
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0297_X_001-mulu-8
+    span:
+    - body
+    - 1665
+    - 1665
+  label: 趙州勘婆
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0297_X_001-mulu-9
+    span:
+    - body
+    - 1689
+    - 1689
+  label: 雪師子
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0297_X_001-mulu-10
+    span:
+    - body
+    - 1712
+    - 1712
+  label: 建康黃尚書請住清真曾以頌却之
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0297_X_001-mulu-11
+    span:
+    - body
+    - 1753
+    - 1753
+  label: 悼遯庵
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0297_X_001-mulu-12
+    span:
+    - body
+    - 1780
+    - 1780
+  label: 藤簟
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0297_X_001-mulu-13
+    span:
+    - body
+    - 1808
+    - 1808
+  label: 開塗田道者求語
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0297_X_001-mulu-14
+    span:
+    - body
+    - 1835
+    - 1835
+  label: 光維那歸鄉
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0297_X_001-mulu-15
+    span:
+    - body
+    - 1860
+    - 1860
+  label: 寄　天童癡絕和尚
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0297_X_001-mulu-16
+    span:
+    - body
+    - 1895
+    - 1895
+  label: 達上人乞語
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0297_X_001-mulu-17
+    span:
+    - body
+    - 1928
+    - 1928
+  label: 碧雲寄華藏故舊
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0297_X_001-mulu-18
+    span:
+    - body
+    - 1963
+    - 1963
+  label: 見侍者求語
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0297_X_001-mulu-19
+    span:
+    - body
+    - 1996
+    - 1996
+  label: 光上人求語
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0297_X_001-mulu-20
+    span:
+    - body
+    - 2067
+    - 2067
+  label: 古禪人乞語
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0297_X_001-mulu-21
+    span:
+    - body
+    - 2100
+    - 2100
+  label: 佛事
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0297_X_001-mulu-22
+    span:
+    - body
+    - 2102
+    - 2102
+  label: 普上座下火
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0297_X_001-mulu-23
+    span:
+    - body
+    - 2163
+    - 2163
+  label: 妙堪上座入塔
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0297_X_001-mulu-24
+    span:
+    - body
+    - 2192
+    - 2192
+  label: No. 1363-B 塔銘
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0297_X_001-mulu-25
+    span:
+    - body
+    - 2510
+    - 2510
+  label: No. 1363-C
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0297_X_001-mulu-26
+    span:
+    - body
+    - 2574
+    - 2574
+  label: No. 1363-D
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0297_X_001-mulu-27
+    span:
+    - body
+    - 2618
+    - 2618
+  label: No. 1363-E
+  type: mulu
+  level: 1
+hash: sha256:b7305961c1be410fae307e22f44c3c44c3cc478fd8b49db6e4a878abbd8e43ef
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

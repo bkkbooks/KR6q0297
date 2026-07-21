@@ -1,13 +1,10 @@
 canonical_identifier: bkk:krp/KR6q0297/x/v1/juan/0
 seq: 0
-front:
+body:
   text: 西山和尚語錄序比丘慧真將與刊布西山亮和尚錄葢予三十年舊交來福泉蘭若求序引泚筆示之云四八年間誑後昆纔開臭口謗宗門如今更刻閑題倡擊水依前覓杖痕淳祐三祀履端人日天目樵叟文禮書于李矦功德寺之退居次第登五峰丐無準跋尾蒙不得辭以此似它使拂我浪言也
   hash: sha256:7f29a29aa39a63036a35277bfa260a99901fc8baf7e15ad25ce9a43b17c5ce6f
   markers:
   - {type: 序, offset: 0, content: No. 1363-A 西山和尚語錄序, id: KR6q0297_X_000-mulu-1, level: '1'}
-body:
-  text: ''
-  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 metadata:
   title: 西山亮禪師語錄
   edition:
@@ -16,4 +13,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X69/X69n1363.xml
     old_id: X69n1363
-hash: sha256:62a7bb30d89aa8808ea76f85a9473470ba8bfca7fc65896ddf29a5591d3b9295
+hash: sha256:dc8d39d3eac3428879610186106d210393c9650097d4048572fe5b7b136dd67a

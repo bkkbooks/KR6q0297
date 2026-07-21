@@ -21,17 +21,17 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6q0297_000.yaml, hash: 'sha256:aec93626cec1b4c4bfd2e45153314b4e5a63ad3ccbe5bd81839fef4c6efc9ff4'}
+  - {seq: 0, filename: KR6q0297_000.yaml, hash: 'sha256:107dfe240d7c0fc059386ddef697e839cc105a39da319ca7d42d52c74c8321e4'}
   - {seq: 1, filename: KR6q0297_001.yaml, hash: 'sha256:66917b22d422e39c7e41ea6984ccda1ed6a89b349353ac9be4ab12e4e1359f55'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0297_000.markers.yaml, hash: 'sha256:bf2b8d45e446cf251daa37db5fa78fad7b56bf5b1567874d0c4f9ea8431203ca'}
+  - {seq: 0, role: markers, filename: assets/KR6q0297_000.markers.yaml, hash: 'sha256:e586ac4955f89cdee4076ca8cb92355c8b9117ac5d6cc3164d9521435e946743'}
   - {seq: 1, role: markers, filename: assets/KR6q0297_001.markers.yaml, hash: 'sha256:6156369abb2fc41127ea5b43cab7482cdf09a89e6b73158466f32a6d0faedbcf'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6q0297_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1363-A 西山和尚語錄序
@@ -317,7 +317,7 @@ table_of_contents:
   label: No. 1363-E
   type: mulu
   level: 1
-hash: sha256:6f3220afa11db7bbe7a4515bef8c899ae6e6c633d7a71bd78f5010cafade62f8
+hash: sha256:306de2401d2e9ce3209ea3b220721e9844e937e994267fbbe484a7c23cafecf5
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
